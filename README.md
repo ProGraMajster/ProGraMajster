@@ -1,6 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101426,100:6366f1&height=220&section=header&text=ProGraMajster&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Independent%20Software%20%26%20Game%20Developer&descAlignY=60&descSize=17" alt="ProGraMajster — Independent Software and Game Developer" />
+# ProGraMajster
+
+**Independent Software & Game Developer**
+
+*Open source · Desktop & Mobile · Web · Game Development*
 
 [![GitHub](https://img.shields.io/badge/GitHub-ProGraMajster-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProGraMajster)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/programajsterofficial)
@@ -19,6 +23,7 @@ I enjoy creating highly customizable software, exploring graphics and rendering 
 | :--- | :--- | :--- |
 | **[ModernFormsNext](https://github.com/ProGraMajster/ModernFormsNext)** | Code-first, cross-platform .NET UI framework powered by SkiaSharp. | Version 2.0.0 |
 | **[ModernTubeDownloader](https://github.com/ProGraMajster/ModernTubeDownloader)** | Desktop media downloader and management tool powered by yt-dlp. | Version 1.5.0 |
+| **Orionis** | Platform for distributing and managing software and games. | Distribution platform |
 | **Orionis.Archive** | Local media and document archive management. | Planned |
 
 ### ModernFormsNext ecosystem
@@ -55,7 +60,7 @@ I enjoy creating highly customizable software, exploring graphics and rendering 
 
 <img width="75%" src="https://streak-stats.demolab.com?user=ProGraMajster&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ProGraMajster&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+[View my full contribution activity on GitHub](https://github.com/ProGraMajster?tab=overview)
 
 </div>
 
@@ -64,7 +69,6 @@ I enjoy creating highly customizable software, exploring graphics and rendering 
 - **ModernFormsNext 2.0.0** — graphics backends, rendering performance, Android support and a richer UI ecosystem.
 - **ModernTubeDownloader 1.5.0** — broader yt-dlp option coverage, stability and usability improvements.
 - **Orionis** — software distribution, updates and invitation-based access.
-- **ProjectEon** — gameplay development and preparation for closed testing through Orionis.
 - **Orionis.Archive** — development planned after ModernTubeDownloader is complete.
 
 ## ❤️ Support independent development
